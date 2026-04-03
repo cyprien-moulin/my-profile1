@@ -1,0 +1,107 @@
+
+body {
+	background-color: rgb(220, 220, 220);
+	color: rgb(30, 30, 30);
+	font-family: Helvetica, sans-serif;
+	font-size: 16px;
+	line-height: 1.6;
+}
+
+
+h1, h2, h3 {
+	color: rgba(0, 0, 139, 1.0);
+	letter-spacing: 1px;
+}
+
+h1 {
+	font-size: 36px;
+	line-height: 1.2;
+}
+
+h2 {
+	font-size: 22px;
+	line-height: 1.4;
+}
+
+
+a {
+	color: rgba(0, 0, 139, 1.0);
+	text-decoration: none;
+	transition: color 0.3s ease;
+}
+
+a:hover {
+	color: red;
+}
+
+
+.btn {
+	display: inline-block;
+	margin-top: 15px;
+	padding: 10px 20px;
+	background-color: rgba(0, 0, 139, 1.0);
+	color: white;
+	border-radius: 4px;
+	transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+	background-color: red;
+	color: white;
+}
+
+
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+
+@media (max-width: 960px) {
+	.container {
+		width: 700px;
+	}
+}
+
+@media (max-width: 720px) {
+	.container {
+		width: 500px;
+	}
+}
+
+@media (max-width: 540px) {
+	.container {
+		width: 300px;
+	}
+}
+
+
+.card-white {
+	background: white;
+	padding: 30px;
+	border-radius: 4px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+	margin-bottom: 20px;
+}
+
+
+.text-center {
+	text-align: center;
+}
+
+.img-circle {
+	border-radius: 50%;
+	width: 150px;
+	height: 150px;
+	object-fit: cover;
+}
+
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline > li {
+	display: inline;
+	padding: 0px 20px;
+}
